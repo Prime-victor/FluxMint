@@ -1,0 +1,11 @@
+# Dependency directories
+node_modules/
+vendor/
+
+# Build outputs
+/dist/
+/build/
+
+# Configuration/Secrets
+.env
+*.log
