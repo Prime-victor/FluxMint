@@ -73,7 +73,8 @@ npm run backend
 5. Start Frontend
 npm run frontend
 
-🎮 Demo Instructions
+
+# 🎮 Demo Instructions
 Connect Wallet: Open the frontend and connect your wallet
 
 Configure Network: Ensure you're on Scroll Sepolia Testnet
@@ -88,7 +89,7 @@ Wait for Confirmation: Watch the transaction status update
 
 View NFT: Check your NFT on OpenSea or similar marketplace
 
-🔧 Technical Details
+# 🔧 Technical Details
 Smart Contract Features
 ERC721 compliant with gasless minting
 
@@ -116,7 +117,7 @@ Real-time transaction updates
 
 Responsive design
 
-🛡️ Security Considerations
+# 🛡️ Security Considerations
 Signature expiration (1 hour default)
 
 Nonce-based replay protection
@@ -127,7 +128,7 @@ Rate limiting on API endpoints
 
 Input validation and sanitization
 
-🧪 Testing
+# 🧪 Testing
 # Run contract tests
 npm run test
 
